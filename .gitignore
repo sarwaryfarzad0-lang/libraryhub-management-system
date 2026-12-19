@@ -1,0 +1,77 @@
+
+# ===================================
+# DEPENDENCIES
+# ===================================
+
+node_modules/
+**/node_modules/
+
+# ===================================
+# BUILD FILES
+# ===================================
+
+dist/
+dist-ssr/
+**/dist/
+coverage/
+
+# ===================================
+# PRIVATE DATABASE FILES
+# ===================================
+
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# ===================================
+# ENVIRONMENT VARIABLES AND SECRETS
+# ===================================
+
+.env
+.env.*
+!.env.example
+
+# ===================================
+# LOGS
+# ===================================
+
+logs/
+**/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ===================================
+# LOCAL FILES
+# ===================================
+
+*.local
+.DS_Store
+Thumbs.db
+
+# ===================================
+# EDITORS
+# ===================================
+
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ===================================
+# TEMPORARY FILES
+# ===================================
+
+*.tmp
+*.bak
+*.old
